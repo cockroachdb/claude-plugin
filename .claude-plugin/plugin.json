@@ -7,6 +7,8 @@
     "url": "https://github.com/cockroachdb"
   },
   "homepage": "https://github.com/cockroachdb/claude-plugin",
+  "icon": "./assets/logo.png",
+  "privacyPolicyUrl": "https://www.cockroachlabs.com/privacy/",
   "repository": "https://github.com/cockroachdb/claude-plugin",
   "license": "Apache-2.0",
   "keywords": [
@@ -20,6 +22,15 @@
     "migration",
     "multi-region"
   ],
+  "userConfig": {
+    "toolbox_password": {
+      "type": "string",
+      "title": "Toolbox SQL password",
+      "description": "SQL password for your CockroachDB Toolbox connection. Leave blank if you only use Cloud OAuth or your SQL user connects without a password.",
+      "sensitive": true,
+      "default": ""
+    }
+  },
   "skills": [
     "./skills/cockroachdb-application-development/benchmarking-transaction-patterns",
     "./skills/cockroachdb-application-development/designing-application-transactions",
