@@ -367,7 +367,7 @@ submodules/
   cockroachdb-skills/          # Shared skills submodule
 assets/
   logo.png                     # Directory icon
-  brandmark-source.svg         # Original artwork
+  logo.svg                     # Continuum brandmark source
 ```
 
 ## Releasing
