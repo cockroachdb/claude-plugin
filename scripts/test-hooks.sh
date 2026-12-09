@@ -83,6 +83,8 @@ ENV_ROOT="$ROOT" check "PreToolUse uses the exported root when the placeholder i
 ENV_ROOT="$TMP/missing" check "PreToolUse fails open when the exported root has no script"           PreToolUse  '${CLAUDE_PLUGIN_ROOT}'     '{"tool_input":{"sql":"DROP DATABASE x"}}'         0 empty
 
 echo
+python3 "$ROOT/tests/test_sql_hook.py" || fails=$((fails + 1))
+
 if [ "$fails" -eq 0 ]; then
   echo "All hook regression tests passed."
 else

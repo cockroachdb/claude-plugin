@@ -5,6 +5,7 @@ on:
     paths:
       - 'hooks/**'
       - 'scripts/**'
+      - 'tests/test_sql_hook.py'
       - '.github/workflows/test-hooks.yml'
   push:
     branches:
@@ -12,6 +13,7 @@ on:
     paths:
       - 'hooks/**'
       - 'scripts/**'
+      - 'tests/test_sql_hook.py'
       - '.github/workflows/test-hooks.yml'
 
 permissions:
