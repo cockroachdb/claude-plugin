@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.12](https://github.com/cockroachdb/claude-plugin/compare/v0.1.11...v0.1.12) (2026-12-09)
+
+
+### Bug Fixes
+
+* check executable SQL tokens in the safety hook ([#33](https://github.com/cockroachdb/claude-plugin/issues/33)) ([1820456](https://github.com/cockroachdb/claude-plugin/commit/1820456f32dff7a9d718bec0bd41315acf8abbd5))
+* secure the Toolbox password and update directory metadata ([#31](https://github.com/cockroachdb/claude-plugin/issues/31)) ([86939e7](https://github.com/cockroachdb/claude-plugin/commit/86939e7916712010cd8057ea609d495faf3b068d))
+
 ## [0.1.11](https://github.com/cockroachdb/claude-plugin/compare/v0.1.10...v0.1.11) (2026-10-09)
 
 
