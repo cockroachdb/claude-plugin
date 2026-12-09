@@ -24,7 +24,6 @@ Set your connection environment variables:
 export COCKROACHDB_HOST=localhost
 export COCKROACHDB_PORT=26257
 export COCKROACHDB_USER=root
-export COCKROACHDB_PASSWORD=
 export COCKROACHDB_DATABASE=defaultdb
 export COCKROACHDB_SSLMODE=disable
 ```
@@ -150,7 +149,7 @@ This repo uses [Release Please](https://github.com/googleapis/release-please) fo
 
 - `.mcp.json` defines the MCP servers the plugin ships.
 - Reference environment variables as `${VAR:-default}`, never as a bare `${VAR}`. Claude Code passes an unset bare reference through as the literal text `${VAR}`, which breaks the server (issue #27).
-- Toolbox uses a set-but-empty variable as an empty value rather than falling back to its default, so give each Toolbox connection setting a non-empty default that matches `tools.yaml`. Only `COCKROACHDB_PASSWORD` defaults to empty.
+- Match the Toolbox connection defaults in `tools.yaml`. Pass the optional SQL password from the sensitive `toolbox_password` plugin setting into the Toolbox process as `COCKROACHDB_PASSWORD`.
 - An optional header uses an empty default, as in `${COCKROACHDB_CLUSTER_ID:-}`. The Cloud MCP server treats an empty `mcp-cluster-id` header as absent.
 - The `tools.yaml` file uses Toolbox v1.1.0 map-based format with `${VAR:default}` syntax for defaults.
 

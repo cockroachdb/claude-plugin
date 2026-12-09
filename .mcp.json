@@ -7,7 +7,7 @@
         "COCKROACHDB_HOST": "${COCKROACHDB_HOST:-localhost}",
         "COCKROACHDB_PORT": "${COCKROACHDB_PORT:-26257}",
         "COCKROACHDB_USER": "${COCKROACHDB_USER:-root}",
-        "COCKROACHDB_PASSWORD": "${COCKROACHDB_PASSWORD:-}",
+        "COCKROACHDB_PASSWORD": "${user_config.toolbox_password}",
         "COCKROACHDB_DATABASE": "${COCKROACHDB_DATABASE:-defaultdb}",
         "COCKROACHDB_SSLMODE": "${COCKROACHDB_SSLMODE:-require}"
       }
